@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pathoclaw"
+version = "0.1.0"
+description = "PathClaw control plane for QuPath whole-slide imaging workflows"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = ["openai>=1.0.0"]
+
+[project.scripts]
+pathclaw = "pathoclaw.cli:main"
+
+[tool.setuptools]
+packages = ["pathoclaw", "pathoclaw.agent", "pathoclaw.qupath"]
